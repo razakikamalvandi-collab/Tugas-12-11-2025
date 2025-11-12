@@ -1,0 +1,131 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #0f1624, #1c2535);
+  padding: 40px;
+  color: #e0e6f0;
+}
+
+h1 {
+  text-align: center;
+  color: #cdd9f0;
+  text-shadow: 0 2px 6px rgba(0, 115, 230, 0.4);
+  letter-spacing: 1px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(34, 43, 58, 0.95);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #2f3b4f;
+  text-align: center;
+  color: #e0e6f0;
+}
+
+th {
+  background: linear-gradient(90deg, #004080, #0059b3);
+  color: #ffffff;
+  text-transform: uppercase;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+tr:hover {
+  background-color: rgba(0, 115, 230, 0.1);
+  transition: 0.3s;
+}
+
+a.btn, button {
+  background: linear-gradient(90deg, #0073e6, #0059b3);
+  color: #fff;
+  padding: 10px 16px;
+  text-decoration: none;
+  border-radius: 6px;
+  display: inline-block;
+  border: none;
+  font-weight: 600;
+  box-shadow: 0 0 8px rgba(0, 115, 230, 0.4);
+  transition: all 0.3s;
+}
+
+a.btn:hover, button:hover {
+  background: linear-gradient(90deg, #3399ff, #0073e6);
+  box-shadow: 0 0 15px rgba(51,153,255,0.6);
+  transform: translateY(-1px);
+}
+
+a.edit {
+  color: #4dd599;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+a.edit:hover {
+  color: #60ffb2;
+}
+
+a.delete {
+  color: #ff6666;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+a.delete:hover {
+  color: #ff8585;
+}
+
+form {
+  max-width: 450px;
+  margin: 30px auto;
+  background: rgba(34, 43, 58, 0.95);
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 600;
+  color: #cdd9f0;
+}
+
+input {
+  width: 100%;
+  padding: 9px;
+  margin-top: 6px;
+  border: 1px solid #33415c;
+  border-radius: 6px;
+  background: #1b2230;
+  color: #e0e6f0;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+input:focus {
+  border-color: #0073e6;
+  box-shadow: 0 0 6px rgba(0,115,230,0.4);
+  outline: none;
+}
+
+.btn-back {
+  background: #3a465e;
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  display: inline-block;
+  transition: all 0.3s;
+}
+
+.btn-back:hover {
+  background: #4d5d7a;
+  transform: translateY(-1px);
+}
